@@ -44,7 +44,7 @@ window.addEventListener("scroll", () => {
   btnSubir.style.display = window.scrollY > 200 ? "block" : "none";
 });
 
-// Contador carrito dinámico (ejemplo: si ya usas lógica, actualiza este contador)
+// Contador carrito dinámico 
 function actualizarContadorCarrito(count) {
   const badge = document.getElementById('cartCount');
   if (!badge) return;
@@ -52,10 +52,10 @@ function actualizarContadorCarrito(count) {
   badge.classList.toggle('d-none', count === 0);
 }
 
-// Ejemplo: cuando agregues producto usa:
+// Ejemplo: cuando agregues producto se usa:
 // actualizarContadorCarrito(nuevoNumero);
 
-// Comportamiento: enter en búsqueda (puedes conectar a tu lógica)
+// Comportamiento: enter en búsqueda (aqui puedo conectar la lógica)
 document.getElementById('searchInput')?.addEventListener('keydown', (e) => {
   if (e.key === 'Enter') {
     e.preventDefault();
@@ -65,4 +65,5 @@ document.getElementById('searchInput')?.addEventListener('keydown', (e) => {
     console.log('buscar:', q);
   }
 });
+
 
