@@ -39,7 +39,6 @@ h2 {
   --glass: rgba(255,255,255,0.04);
 }
 
-/* Navbar estilo Steam */
 .steam-like-navbar {
   background: linear-gradient(180deg, rgba(18,18,18,0.98), rgba(8,8,8,0.95));
   border-bottom: 1px solid rgba(255,255,255,0.03);
@@ -75,7 +74,6 @@ h2 {
 }
 .steam-like-navbar .nav-link:hover { color: #fff; }
 
-/* Search */
 .search-wrapper {
   position: relative;
   display: flex;
@@ -126,7 +124,6 @@ h2 {
   font-weight:700;
 }
 
-/* Responsive small screens: search más compacta */
 @media (max-width: 767px) {
   .search-wrapper { width: 100%; }
   .search-input { padding: 8px 10px; font-size: 0.95rem; }
@@ -134,7 +131,6 @@ h2 {
   .user-name { display:none; }
 }
 
-/* Estilo Steam-like con Bootstrap */
 .steam-navbar {
   background: linear-gradient(180deg, #0e0f11, #0b0b0c);
   border-bottom: 1px solid rgba(255,255,255,0.03);
@@ -195,7 +191,6 @@ h2 {
   background: rgba(255,255,255,0.02);
 }
 
-/* Cart badge */
 #cartCount {
   position: absolute;
   top: -6px;
@@ -204,7 +199,6 @@ h2 {
   font-size: .7rem;
 }
 
-/* Small screens adjustments */
 @media (max-width: 767px) {
   .search-group { width: 100%; }
   .brand-text { display: none; }
@@ -224,4 +218,5 @@ h2 {
   align-items: center;     /* Centrar verticalmente */
   margin: 40px auto;
 }
+
 
